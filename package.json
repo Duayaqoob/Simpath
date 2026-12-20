@@ -8,7 +8,9 @@
     "start": "node server.js",
     "test": "node --test tests/api.test.js tests/careers.test.js tests/ditl.test.js tests/ai.test.js tests/avatar.test.js tests/achievements.test.js"
   },
-  "engines": { "node": ">=18.18" },
+ "engines": {
+  "node": "22.x"
+},
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "better-sqlite3": "^11.7.0",

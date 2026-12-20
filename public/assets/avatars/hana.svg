@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440" role="img" aria-label="Hana, a cheerful chibi girl with dark twin tails and a cream knit sweater">
+  <title>Hana</title>
+  <defs>
+    <linearGradient id="hana-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3D66"/><stop offset="1" stop-color="#1D2040"/></linearGradient>
+  <linearGradient id="hana-hair2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A3D66"/><stop offset="1" stop-color="#1D2040"/></linearGradient>
+    <linearGradient id="hana-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE0CE"/><stop offset="1" stop-color="#EFC4A8"/></linearGradient>
+    <radialGradient id="hana-face" cx=".5" cy=".42" r=".65"><stop offset="0" stop-color="#FFEBDD"/><stop offset="1" stop-color="#FBE0CE"/></radialGradient>
+    <linearGradient id="hana-knit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1DE"/><stop offset="1" stop-color="#F2D3B0"/></linearGradient>
+    <linearGradient id="hana-iris" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D98A62"/><stop offset="1" stop-color="#8E4A33"/></linearGradient>
+    <radialGradient id="hana-blush"><stop offset="0" stop-color="#FF8FA3" stop-opacity=".65"/><stop offset="1" stop-color="#FF8FA3" stop-opacity="0"/></radialGradient>
+    <clipPath id="hana-faceclip"><path d="M108,160 C108,100 150,84 200,84 C250,84 292,100 292,160 C292,215 252,256 200,256 C148,256 108,215 108,160 Z"/></clipPath>
+  </defs>
+  <ellipse cx="200" cy="430" rx="104" ry="9" fill="#000000" opacity=".08"/>
+  <g id="hair-back"><path d="M100,150 C90,86 142,46 200,46 C260,46 310,86 300,150 L296,200 L104,200 Z" fill="url(#hana-hair)"/><path d="M100,146 C62,156 50,222 58,292 C64,336 84,352 104,344 C112,300 104,236 114,190 Z" fill="url(#hana-hair)"/>
+      <path d="M70,230 C66,270 70,310 84,338" stroke="#1D2040" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".45"/>
+      <path d="M86,176 C78,230 84,290 96,336" stroke="#B9C3FF" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".35"/>
+      <ellipse cx="98" cy="164" rx="11" ry="16" fill="#FFB48F" transform="rotate(18 98 164)"/>
+      <path d="M94,154 q4,10 0,20" stroke="#FFFFFF" stroke-width="2" fill="none" opacity=".5" stroke-linecap="round"/><path d="M300,146 C338,156 350,222 342,292 C336,336 316,352 296,344 C288,300 296,236 286,190 Z" fill="url(#hana-hair)"/>
+      <path d="M330,230 C334,270 330,310 316,338" stroke="#1D2040" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".45"/>
+      <path d="M314,176 C322,230 316,290 304,336" stroke="#B9C3FF" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".35"/>
+      <ellipse cx="302" cy="164" rx="11" ry="16" fill="#FFB48F" transform="rotate(-18 302 164)"/>
+      <path d="M306,154 q4,10 0,20" stroke="#FFFFFF" stroke-width="2" fill="none" opacity=".5" stroke-linecap="round"/></g>
+  <g id="legs"><path d="M158,380 L158,414 Q158,420 164,420 L182,420 Q188,420 188,414 L188,380 Z" fill="#F6B6A0"/>
+      <path d="M212,380 L212,414 Q212,420 218,420 L236,420 Q242,420 242,414 L242,380 Z" fill="#F6B6A0"/>
+      <path d="M150,424 Q150,414 170,414 Q192,414 192,424 Q192,432 170,432 Q150,432 150,424 Z" fill="#FFFFFF"/>
+      <path d="M208,424 Q208,414 230,414 Q250,414 250,424 Q250,432 230,432 Q208,432 208,424 Z" fill="#FFFFFF"/>
+      <path d="M152,429 Q171,434 190,429" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".9"/>
+      <path d="M210,429 Q229,434 248,429" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".9"/></g>
+  <rect x="184" y="240" width="32" height="44" rx="12" fill="url(#hana-skin)"/>
+  <ellipse cx="200" cy="268" rx="22" ry="8" fill="#000000" opacity=".07"/>
+  <g id="outfit"><path d="M138,284 Q168,272 188,277 Q200,284 212,277 Q232,272 262,284 L284,384 Q200,402 116,384 Z" fill="url(#hana-knit)"/>
+      <path d="M136,300 Q130,340 124,380" stroke="#FFFFFF" stroke-width="3" opacity=".18" fill="none" stroke-linecap="round"/>
+      <path d="M124,366 Q200,382 276,366" stroke="#FFC7A3" stroke-width="14" fill="none" opacity=".9"/>
+      <path d="M126,342 Q200,356 274,342" stroke="#FFC7A3" stroke-width="5" fill="none" opacity=".7"/>
+      <path d="M200,336 c-10,-8 -20,2 -10,12 l10,9 10,-9 c10,-10 0,-20 -10,-12 z" fill="#FFB5BE" stroke="#F59AA8" stroke-width="1.2"/><path d="M166,276 Q200,296 234,276" stroke="#FFC7A3" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <path d="M168,278 Q200,298 232,278" stroke="#F2D3B0" stroke-width="2" stroke-linecap="round" fill="none" opacity=".6"/><ellipse cx="100" cy="396" rx="11" ry="9" fill="url(#hana-skin)"/><ellipse cx="300" cy="396" rx="11" ry="9" fill="url(#hana-skin)"/>
+      <path d="M150,280 C128,282 112,296 104,322 C96,346 88,366 86,384 C96,396 118,396 126,386 C130,362 140,340 156,322 Z" fill="url(#hana-knit)"/><path d="M250,280 C272,282 288,296 296,322 C304,346 312,366 314,384 C304,396 282,396 274,386 C270,362 260,340 244,322 Z" fill="url(#hana-knit)"/>
+      <path d="M130,302 C116,330 108,356 104,378" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".2" stroke-linecap="round"/>
+      <ellipse cx="105" cy="388" rx="20" ry="8" fill="#F2D3B0" transform="rotate(-8 105 388)" opacity=".85"/><ellipse cx="295" cy="388" rx="20" ry="8" fill="#F2D3B0" transform="rotate(8 295 388)" opacity=".85"/></g>
+  <g id="face">
+    <ellipse cx="108" cy="184" rx="11" ry="16" fill="url(#hana-skin)"/><ellipse cx="292" cy="184" rx="11" ry="16" fill="url(#hana-skin)"/>
+    <path d="M108,160 C108,100 150,84 200,84 C250,84 292,100 292,160 C292,215 252,256 200,256 C148,256 108,215 108,160 Z" fill="url(#hana-face)"/>
+    <ellipse cx="138" cy="210" rx="22" ry="13" fill="url(#hana-blush)"/><ellipse cx="262" cy="210" rx="22" ry="13" fill="url(#hana-blush)"/>
+    <g>
+    <ellipse cx="158" cy="181" rx="21" ry="25" fill="#FFFFFF"/>
+    <ellipse cx="158" cy="184" rx="17.5" ry="22" fill="url(#hana-iris)"/>
+    <ellipse cx="158" cy="187" rx="8.5" ry="12.5" fill="#2B2238"/>
+    <ellipse cx="158" cy="196" rx="11" ry="5" fill="#FFFFFF" opacity=".28"/>
+    <circle cx="151.5" cy="174" r="6.5" fill="#FFFFFF"/>
+    <circle cx="165" cy="192" r="3" fill="#FFFFFF" opacity=".9"/>
+    <path d="M136,172 C142,154 174,154 180,172" stroke="#2B2238" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M141,205 Q158,212 175,205" stroke="#2B2238" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".45"/>
+    <path d="M136,171 q-7,-1 -10,-8" stroke="#2B2238" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g><g>
+    <ellipse cx="242" cy="181" rx="21" ry="25" fill="#FFFFFF"/>
+    <ellipse cx="242" cy="184" rx="17.5" ry="22" fill="url(#hana-iris)"/>
+    <ellipse cx="242" cy="187" rx="8.5" ry="12.5" fill="#2B2238"/>
+    <ellipse cx="242" cy="196" rx="11" ry="5" fill="#FFFFFF" opacity=".28"/>
+    <circle cx="235.5" cy="174" r="6.5" fill="#FFFFFF"/>
+    <circle cx="249" cy="192" r="3" fill="#FFFFFF" opacity=".9"/>
+    <path d="M220,172 C226,154 258,154 264,172" stroke="#2B2238" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M225,205 Q242,212 259,205" stroke="#2B2238" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".45"/>
+    <path d="M264,171 q7,-1 10,-8" stroke="#2B2238" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+    <path d="M142,151 Q158,142 175,149" stroke="#34304F" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+  <path d="M225,149 Q242,142 258,151" stroke="#34304F" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+    <path d="M197,207 Q200,211 204,207" stroke="#EFC4A8" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <path d="M188,222 Q194,230 200,223 Q206,230 212,222" stroke="#C76A68" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <g clip-path="url(#hana-faceclip)"><path d="M96,172 C86,96 134,52 200,52 C268,52 314,96 304,172 C300,154 298,146 292,140 Q264,152 238,140 Q220,154 200,142 Q180,154 162,140 Q136,152 108,140 C102,146 100,154 96,172 Z" fill="#7A4B3A" opacity=".14" transform="translate(0,8)"/></g>
+  </g>
+  <g id="hair-front"><path d="M102,120 C90,180 98,230 112,262 C124,256 128,234 126,208 C124,184 122,150 120,120 Z" fill="url(#hana-hair)"/>
+      <path d="M298,120 C310,180 302,230 288,262 C276,256 272,234 274,208 C276,184 278,150 280,120 Z" fill="url(#hana-hair)"/>
+      <path d="M108,176 C104,206 108,236 116,254" stroke="#1D2040" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.45"/><path d="M292,176 C296,206 292,236 284,254" stroke="#1D2040" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.45"/><path d="M96,172 C86,96 134,52 200,52 C268,52 314,96 304,172 C300,154 298,146 292,140 Q264,152 238,140 Q220,154 200,142 Q180,154 162,140 Q136,152 108,140 C102,146 100,154 96,172 Z" fill="url(#hana-hair)"/>
+      <path d="M118,96 C150,64 250,62 284,94 C250,76 154,80 118,96 Z" fill="#B9C3FF" opacity=".32"/>
+      <path d="M200,56 C198,90 196,116 200,138" stroke="#1D2040" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4"/><path d="M160,64 C152,92 150,118 156,138" stroke="#1D2040" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4"/><path d="M244,64 C250,92 252,118 246,138" stroke="#1D2040" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4"/><path d="M122,96 C114,116 112,134 114,146" stroke="#1D2040" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4"/></g>
+  <g id="acc-glasses" display="none">
+      <circle cx="158" cy="181" r="31" fill="#FFFFFF" fill-opacity=".14" stroke="#4B3F72" stroke-width="5"/>
+      <circle cx="242" cy="181" r="31" fill="#FFFFFF" fill-opacity=".14" stroke="#4B3F72" stroke-width="5"/>
+      <path d="M189,176 Q200,167 211,176" stroke="#4B3F72" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M127,176 L110,172 M273,176 L290,172" stroke="#4B3F72" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M138,166 q8,-8 18,-9 M222,166 q8,-8 18,-9" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/>
+    </g>
+    <g id="acc-headphones" display="none">
+      <path d="M104,176 C98,36 302,36 296,176" stroke="#FF9FB0" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M104,176 C98,40 302,40 296,176" stroke="#FFC9D3" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/>
+      <rect x="82" y="158" width="32" height="58" rx="16" fill="#FF9FB0" stroke="#F27F96" stroke-width="2.5"/>
+      <rect x="88" y="168" width="20" height="38" rx="10" fill="#FFD3DB"/>
+      <rect x="286" y="158" width="32" height="58" rx="16" fill="#FF9FB0" stroke="#F27F96" stroke-width="2.5"/>
+      <rect x="292" y="168" width="20" height="38" rx="10" fill="#FFD3DB"/>
+    </g>
+    <g id="acc-star-clip" display="none"><g transform="translate(152,98) rotate(-14)"><path d="M0,-15 L4.4,-5 L15,-4.6 L6.8,2.4 L9.4,12.8 L0,7 L-9.4,12.8 L-6.8,2.4 L-15,-4.6 L-4.4,-5 Z" fill="#FFD96A" stroke="#E0A82E" stroke-width="2" stroke-linejoin="round"/><path d="M0,-9 L2,-3 L-3,-4 Z" fill="#FFFFFF" opacity=".7"/></g></g>
+</svg>

@@ -38,6 +38,7 @@ function readCookie(header, name) {
 function createApp({ db, sessionDays = 7, production = false, uploadDir = path.join(__dirname, 'storage', 'uploads') }) {
   const app = express();
   app.disable('x-powered-by');
+  app.set('trust proxy', 1);
   app.use(helmet({
     contentSecurityPolicy: {
       directives: { ...helmet.contentSecurityPolicy.getDefaultDirectives(), 'img-src': ["'self'", 'data:', 'blob:'], 'upgrade-insecure-requests': null },
